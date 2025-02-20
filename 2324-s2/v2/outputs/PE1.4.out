@@ -1,0 +1,8 @@
+0.000 Car signal turns green. Cars waiting: [ 0:[ ] ]
+1.000 P0 arrives
+3.000 Pedestrian signal turns green. Pedestrian waiting: [ 0:[ P0 ] ]
+3.000 C0 arrives
+3.100 C1 arrives
+4.000 Car signal turns green. Cars waiting: [ 0:[ C0 ] ]
+7.000 Pedestrian signal turns green. Pedestrian waiting: [ 0:[ ] ]
+8.000 Car signal turns green. Cars waiting: [ 0:[ ] ]
